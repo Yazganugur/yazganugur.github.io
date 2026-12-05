@@ -5,31 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Yazgan Uğur — İstanbul Üniversitesi, mikrobiyoloji ve biyoinformatik araştırmaları.">
   <meta name="theme-color" content="#f6f5ef">
-  <title>Yazgan Uğur — Research & Projects</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <title>Yazgan Uğur — Akademik web sitesi</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
 </head>
-<body>
+<body class="home-page" data-page="home" data-title-tr="Yazgan Uğur — Akademik web sitesi" data-title-en="Yazgan Uğur — Academic website">
   <a class="skip-link" href="#main">İçeriğe geç / Skip to content</a>
   <header class="site-header" id="top">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="Yazgan Uğur, home"><span class="brand-mark">yu<span>.</span></span><span class="brand-name">YAZGAN UĞUR</span></a>
+      <a class="brand" href="./" aria-label="Yazgan Uğur, home"><span class="brand-mark">yu<span>.</span></span><span class="brand-name">YAZGAN UĞUR</span></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Menüyü aç / Open menu">☰</button>
-      <nav id="navigation" aria-label="Main navigation">
-        <a href="#research"><span data-tr>Araştırma</span><span data-en hidden>Research</span></a>
-        <a href="#projects"><span data-tr>Projeler</span><span data-en hidden>Projects</span></a>
-        <a href="#publications"><span data-tr>Yayınlar</span><span data-en hidden>Publications</span></a>
-                <a href="#cv">CV</a>
-<a href="#notes"><span data-tr>Notlar</span><span data-en hidden>Notes</span></a>
-        <a href="#contact"><span data-tr>İletişim</span><span data-en hidden>Contact</span></a>
-      </nav>
+      <nav id="navigation" aria-label="Main navigation"><a href="./research/"><span data-tr>Araştırma</span><span data-en hidden>Research</span></a>
+        <a href="./projects/"><span data-tr>Projeler</span><span data-en hidden>Projects</span></a>
+        <a href="./publications/"><span data-tr>Yayınlar</span><span data-en hidden>Publications</span></a>
+        <a href="./cv/">CV</a>
+        <a href="./blog/">Blog</a>
+        <a href="./gallery/"><span data-tr>Albüm</span><span data-en hidden>Album</span></a>
+        <a href="./contact/"><span data-tr>İletişim</span><span data-en hidden>Contact</span></a></nav>
       <div class="language-toggle" role="group" aria-label="Language / Dil">
         <button data-language="tr" aria-pressed="true">TR</button><button data-language="en" aria-pressed="false">EN</button>
       </div>
     </div>
   </header>
   <main id="main">
+    
     <section class="hero shell" id="about">
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot"></span><span data-tr>MİKROBİYOLOJİ · BİYOİNFORMATİK</span><span data-en hidden>MICROBIOLOGY · BIOINFORMATICS</span></p>
@@ -39,8 +39,8 @@
         <p class="intro" data-tr>Mikroorganizmaların çevreleriyle nasıl etkileştiğini, genomların bize bu ilişkiler hakkında neler söyleyebileceğini araştırıyorum. Deneysel mikrobiyoloji ile hesaplamalı biyolojiyi bir araya getiriyorum.</p>
         <p class="intro" data-en hidden>I study how microorganisms interact with their environments and what their genomes reveal about these relationships. My work brings together experimental microbiology and computational biology.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#research"><span data-tr>Araştırmalarımı keşfet</span><span data-en hidden>Explore my research</span><span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="#cv"><span data-tr>Özgeçmiş</span><span data-en hidden>Curriculum vitae</span><span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="./research/"><span data-tr>Araştırmalarımı keşfet</span><span data-en hidden>Explore my research</span><span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="./cv/"><span data-tr>Özgeçmiş</span><span data-en hidden>Curriculum vitae</span><span aria-hidden="true">↓</span></a>
         </div>
       </div>
       <aside class="hero-visual" aria-label="Interactive microbiology illustrations" id="research-explorer">
@@ -95,59 +95,19 @@
         <p class="visual-note" data-tr>Temsili bilimsel çizimler · Deneysel sonuç değildir.</p><p class="visual-note" data-en hidden>Schematic scientific illustrations · Not experimental results.</p>
       </aside>
     </section>
-    <section class="section shell" id="research">
-      <div class="section-heading"><div><p class="eyebrow">01 / RESEARCH</p><h2 data-tr>Araştırma alanları</h2><h2 data-en hidden>Research interests</h2></div><p data-tr>Laboratuvardan genomlara, moleküllerden ekosistemlere.</p><p data-en hidden>From the lab to genomes, from molecules to ecosystems.</p></div>
-      <div class="research-grid">
-        <article class="research-card"><span class="card-number">01.</span><svg viewBox="0 0 96 74" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 48c15-11 27 10 42 0s27 10 42 0M6 61c15-11 27 10 42 0s27 10 42 0"/><rect x="24" y="10" width="48" height="30" rx="6"/><path d="M40 10v30m16-30v30M24 25h48"/></g></svg><h3 data-tr>Mikrobiyal korozyon</h3><h3 data-en hidden>Microbial corrosion</h3><p data-tr>Denizel ortamlarda mikrobiyolojik etkili korozyon, anaerobik bakteriler ve metal yüzeylerle etkileşimler.</p><p data-en hidden>Microbiologically influenced corrosion in marine environments, anaerobic bacteria and interactions with metal surfaces.</p><span class="tag">MIC · Marine microbiology</span></article>
-        <article class="research-card"><span class="card-number">02.</span><svg viewBox="0 0 96 74" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="48,5 65,15 65,33 48,43 31,33 31,15"/><path d="M48 43v17m-10-10h20m-10 10L35 69m13-9 13 9M31 15l17 10 17-10M48 25v18"/><circle cx="79" cy="49" r="6"/><circle cx="16" cy="28" r="4"/></g></svg><h3 data-tr>Faj genomikleri</h3><h3 data-en hidden>Phage genomics</h3><p data-tr>Bakteriyofaj genomları, aday yardımcı metabolik genler ve faj–konak etkileşimlerinin hesaplamalı analizi.</p><p data-en hidden>Bacteriophage genomes, candidate auxiliary metabolic genes and computational analysis of phage–host interactions.</p><span class="tag">Viromics · AMG</span></article>
-        <article class="research-card"><span class="card-number">03.</span><svg viewBox="0 0 96 74" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 25l14-8 14 8v16l-14 8-14-8zM36 25l14-8 14 8v16l-14 8-14-8zM64 25l14-8 14 8v16l-14 8-14-8zM22 49v11m28-11v11m28-11v11M22 17V8m28 9V8m28 9V8"/></g></svg><h3 data-tr>Enzimler ve biyobozunma</h3><h3 data-en hidden>Enzymes & biodegradation</h3><p data-tr>Bakteriyel selülazlar, selülozun biyobozunması ve kültürel miras niteliğindeki kâğıt materyallerin mikrobiyolojisi.</p><p data-en hidden>Bacterial cellulases, cellulose biodegradation and the microbiology of paper-based cultural heritage.</p><span class="tag">Cellulase · CAZymes</span></article>
-      </div>
-    </section>
-    <section class="section shell" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">02 / RESEARCH PROJECTS</p><h2 data-tr>Güncel araştırma projeleri</h2><h2 data-en hidden>Current research projects</h2></div><p data-tr>Üzerinde çalıştığım bağımsız ve disiplinler arası araştırmalar.</p><p data-en hidden>My current independent and interdisciplinary research.</p></div>
-      <div class="ongoing-grid">
-        <article class="ongoing-project"><div class="ongoing-meta"><span class="project-kicker">01 / VIRAL GENOMICS</span><span class="status" data-tr>Devam ediyor</span><span class="status" data-en hidden>Ongoing</span></div><h3>VERM</h3><p class="ongoing-subtitle" data-tr>Faj genomikleri ve yardımcı metabolik genler</p><p class="ongoing-subtitle" data-en hidden>Phage genomics and auxiliary metabolic genes</p><p data-tr>Bakteriyofaj genomlarındaki yardımcı metabolik gen adaylarını ve bu genlerin faj–konak etkileşimlerindeki potansiyel rollerini inceleyen hesaplamalı araştırma.</p><p data-en hidden>A computational study of candidate auxiliary metabolic genes in bacteriophage genomes and their possible roles in phage–host interactions.</p></article>
-        <article class="ongoing-project"><div class="ongoing-meta"><span class="project-kicker">02 / ENZYME MICROBIOLOGY</span><span class="status review" data-tr>Hakem sürecinde</span><span class="status review" data-en hidden>Under peer review</span></div><h3 data-tr>Bakteriyel selülazlar</h3><h3 data-en hidden>Bacterial cellulases</h3><p class="ongoing-subtitle" data-tr>Selüloz biyobozunması ve yapısal değişimler</p><p class="ongoing-subtitle" data-en hidden>Cellulose biodegradation and structural changes</p><p data-tr><i>Bacillus velezensis</i> kaynaklı selülaz enzimlerinin üretimini, aktivitesini ve selüloz yapısı üzerindeki etkilerini araştıran deneysel çalışma.</p><p data-en hidden>An experimental study of cellulase production, enzyme activity and the effects of <i>Bacillus velezensis</i> cellulases on cellulose structure.</p></article>
-        <article class="ongoing-project"><div class="ongoing-meta"><span class="project-kicker">03 / DIGITAL HUMANITIES</span><span class="status" data-tr>Devam ediyor</span><span class="status" data-en hidden>Ongoing</span></div><h3>RijalAtlas</h3><p class="ongoing-subtitle" data-tr>Hadis râvisi değerlendirmelerinin nicel analizi</p><p class="ongoing-subtitle" data-en hidden>Quantitative analysis of hadith narrator evaluations</p><p data-tr>Erken dönem hadis tenkidindeki râvi değerlendirmeleri ile mezhebî nitelemeler arasındaki ilişkileri nicel yöntemlerle araştıran disiplinler arası çalışma.</p><p data-en hidden>An interdisciplinary study using quantitative methods to explore the relationship between narrator evaluations and sectarian labels in early hadith criticism.</p></article>
-        <article class="ongoing-project"><div class="ongoing-meta"><span class="project-kicker">04 / EVOLUTIONARY GENOMICS</span><span class="status" data-tr>Devam ediyor</span><span class="status" data-en hidden>Ongoing</span></div><h3>BacEvoAtlas</h3><p class="ongoing-subtitle">Bacterial Evolutionary Atlas</p><p data-tr>Bakteriyel genomlarda gen ailelerinin ve gen sistemlerinin evrimini, farklı soylar arasındaki korunma, kayıp ve genomik düzen değişimleri üzerinden inceler.</p><p data-en hidden>Explores the evolution of bacterial gene families and gene systems by studying patterns of conservation, loss and genomic organization across lineages.</p></article>
-      </div>
-      <div class="other-projects-heading"><h3 data-tr>Diğer çalışmalar</h3><h3 data-en hidden>Other projects</h3></div>
-      <div class="project-list">
-        <article class="project"><span class="project-kicker">FUNDED RESEARCH</span><div><div class="project-title"><h3>CORRASBLUE</h3><span class="status" data-tr>Proje bursiyeri</span><span class="status" data-en hidden>Project scholar</span></div><p data-tr>Sürdürülebilir mavi ekonomi için dijital ikiz modeliyle kıyı korozyon risk yönetimi. Proje bursiyeri olarak mikrobiyoloji araştırmalarına katkı sağlıyorum.</p><p data-en hidden>Coastal corrosion risk management through a digital twin model for a sustainable blue economy. I contribute to microbiology research as a project scholarship holder.</p></div><a class="project-link" href="https://corrasblue.org/" target="_blank" rel="noopener noreferrer" aria-label="CORRASBLUE website">↗</a></article>
-        <article class="project"><span class="project-kicker">SOFTWARE</span><div><div class="project-title"><h3>Lobi Ligi</h3><span class="status muted" data-tr>Kişisel proje</span><span class="status muted" data-en hidden>Personal project</span></div><p data-tr>Arkadaş grubumuz için Counter-Strike 2 maç sonuçları, oyuncu istatistikleri ve dengeli takım oluşturma üzerine geliştirdiğimiz web uygulaması.</p><p data-en hidden>A web application developed for our friend group to track Counter-Strike 2 matches, player statistics and balanced team formation.</p></div><span class="project-mark" aria-hidden="true">···</span></article>
-      </div>
-    </section>
-    <section class="section shell" id="publications">
-      <div class="section-heading"><div><p class="eyebrow">03 / PUBLICATIONS</p><h2 data-tr>Akademik çalışmalar</h2><h2 data-en hidden>Scholarly work</h2></div><p data-tr>Tezler, makaleler ve bilimsel yayınlar.</p><p data-en hidden>Theses, papers and scholarly publications.</p></div>
-      <div class="project-list"><article class="project"><span class="project-kicker">2026 / THESIS</span><div><div class="project-title"><h3 data-tr><i>Niallia circulans</i> Bakterisinin Selülaz Aktivitesinin İncelenmesi</h3><h3 data-en hidden>Investigation of Cellulase Activity of <i>Niallia circulans</i> Bacteria</h3></div><p data-tr>Yazgan Uğur · İstanbul Üniversitesi · Yüksek lisans tezi</p><p data-en hidden>Yazgan Uğur · Istanbul University · MSc thesis</p></div><a href="https://tez.yok.gov.tr/UlusalTezMerkezi/TezGoster?key=KOgdn9H3uVnWeb15j2W4h99e9e7OtIkMvmc2VX4u3yU6MdW1adY0ErN6zV4ZbvN2" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="National Thesis Center">↗</a></article></div>
-      <p class="section-note" data-tr>Diğer yayınlar, bibliyografik bilgileri kesinleştikçe eklenecek.</p><p class="section-note" data-en hidden>Other publications will be added once their bibliographic details are verified.</p>
-    </section>
-    <section class="section shell" id="cv">
-      <div class="section-heading"><div><p class="eyebrow">04 / CURRICULUM VITAE</p><h2 data-tr>Akademik yolculuk</h2><h2 data-en hidden>Academic journey</h2></div><button class="button secondary print-button" id="print-cv"><span data-tr>CV'yi yazdır / PDF</span><span data-en hidden>Print / save CV as PDF</span><span aria-hidden="true">↗</span></button></div>
-      <div class="cv-layout">
-        <div class="cv-main">
-          <div class="timeline">
-            <article class="timeline-entry"><div class="period"><span data-tr>2026 — Devam ediyor</span><span data-en hidden>2026 — Present</span><span class="now-dot"></span></div><div><h3 data-tr>Doktora · Temel ve Endüstriyel Mikrobiyoloji</h3><h3 data-en hidden>PhD · Fundamental and Industrial Microbiology</h3><p class="institution">İstanbul Üniversitesi / Istanbul University</p><p data-tr>Fen Bilimleri Enstitüsü</p><p data-en hidden>Institute of Graduate Studies in Sciences</p></div></article>
-            <article class="timeline-entry"><div class="period">2022 — 2026</div><div><h3 data-tr>Yüksek Lisans · Temel ve Endüstriyel Mikrobiyoloji</h3><h3 data-en hidden>MSc · Fundamental and Industrial Microbiology</h3><p class="institution">İstanbul Üniversitesi / Istanbul University</p><p data-tr>Mezuniyet ortalaması: 4.00 / 4.00</p><p data-en hidden>GPA: 4.00 / 4.00</p></div></article>
-            <article class="timeline-entry"><div class="period">2016 — 2022</div><div><h3 data-tr>Lisans · Biyoloji</h3><h3 data-en hidden>BSc · Biology</h3><p class="institution">İstanbul Üniversitesi / Istanbul University</p><p data-tr>Fen Fakültesi · Onur derecesi</p><p data-en hidden>Faculty of Science · Graduated with honours</p></div></article>
-          </div>
-          <div class="thesis"><span class="small-label" data-tr>YÜKSEK LİSANS TEZİ · 2026</span><span class="small-label" data-en hidden>MASTER'S THESIS · 2026</span><h3 data-tr><i>Niallia circulans</i> Bakterisinin Selülaz Aktivitesinin İncelenmesi</h3><h3 data-en hidden>Investigation of Cellulase Activity of <i>Niallia circulans</i> Bacteria</h3><a class="text-link" href="https://tez.yok.gov.tr/UlusalTezMerkezi/TezGoster?key=KOgdn9H3uVnWeb15j2W4h99e9e7OtIkMvmc2VX4u3yU6MdW1adY0ErN6zV4ZbvN2" target="_blank" rel="noopener noreferrer"><span data-tr>YÖK Ulusal Tez Merkezi</span><span data-en hidden>National Thesis Center</span> ↗</a></div>
-        </div>
-        <aside class="cv-sidebar">
-          <p class="small-label" data-tr>YÖNTEMLER & ARAÇLAR</p><p class="small-label" data-en hidden>METHODS & TOOLS</p>
-          <div class="skills-list"><span>Anaerobic cultivation</span><span>Microbial ecology</span><span>Electrochemical tests</span><span>Enzyme assays</span><span>FTIR-ATR</span><span>Genome annotation</span><span>Linux / Bash</span><span>HPC / SLURM</span></div>
-          <div class="sidebar-divider"></div>
-          <p class="small-label" data-tr>EĞİTİM & ETKİNLİKLER</p><p class="small-label" data-en hidden>TRAINING & EVENTS</p>
-          <p class="event"><b>KORSEM'24</b><span data-tr>16. Uluslararası Korozyon Sempozyumu · 2024</span><span data-en hidden>16th International Corrosion Symposium · 2024</span></p>
-          <p class="event"><b>MIC Industry Workshop</b><span>EUROMIC / COST CA20130 · 2023</span></p>
-        </aside>
-      </div>
-    </section>
-    <section class="section shell" id="notes">
-      <div class="section-heading"><div><p class="eyebrow">05 / NOTES & LEARNING</p><h2 data-tr>Bilimsel notlar</h2><h2 data-en hidden>Science notes</h2></div></div>
-      <div class="notes-panel"><span class="small-label" data-tr>NOT DEFTERİ</span><span class="small-label" data-en hidden>NOTEBOOK</span><h3 data-tr>Bilgiyi anlaşılır ve paylaşılabilir hale getirmek.</h3><h3 data-en hidden>Making knowledge understandable and shareable.</h3><p data-tr>Mikrobiyoloji, biyoinformatik ve bilim felsefesi üzerine yazılar, kaynaklar ve ders materyalleri bu bölümde yer alacak.</p><p data-en hidden>Essays, resources and educational material on microbiology, bioinformatics and the philosophy of science will appear here.</p></div>
-    </section>
-    <section class="contact section" id="contact"><div class="shell contact-inner"><div><p class="eyebrow">06 / CONTACT</p><h2 data-tr>Birlikte düşünelim<span>.</span></h2><h2 data-en hidden>Let's connect<span>.</span></h2><p data-tr>Araştırma, akademik iş birlikleri veya ilgili projeler hakkında iletişime geçebilirsiniz.</p><p data-en hidden>Feel free to contact me about research, academic collaboration or related projects.</p></div><div class="contact-links"><a class="contact-link" href="mailto:yazgan.ugur@ogr.iu.edu.tr"><span class="contact-mail">yazgan.ugur@ogr.iu.edu.tr</span><span aria-hidden="true">↗</span></a><a class="contact-link" href="https://github.com/Yazganugur" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="section shell home-directory" aria-labelledby="directory-heading">
+  <div class="section-heading"><div><p class="eyebrow">EXPLORE / KEŞFET</p><h2 id="directory-heading" data-tr>Akademik çalışmalarım</h2><h2 data-en hidden>Explore my academic work</h2></div><p data-tr>Araştırmalarım, akademik geçmişim ve bilim merakıma dair notlar.</p><p data-en hidden>Research, academic background and notes from my scientific explorations.</p></div>
+  <div class="directory-grid">
+    <a class="directory-card" href="./research/"><span class="directory-number">01 / RESEARCH</span><h3 data-tr>Araştırma alanları</h3><h3 data-en hidden>Research interests</h3><p data-tr>Mikrobiyoloji, genomik ve biyobozunma.</p><p data-en hidden>Microbiology, genomics and biodegradation.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card" href="./projects/"><span class="directory-number">02 / PROJECTS</span><h3 data-tr>Güncel projeler</h3><h3 data-en hidden>Current projects</h3><p data-tr>Dört güncel araştırma ve diğer çalışmalar.</p><p data-en hidden>Four current research projects and other work.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card" href="./publications/"><span class="directory-number">03 / PUBLICATIONS</span><h3 data-tr>Akademik yayınlar</h3><h3 data-en hidden>Publications</h3><p data-tr>Tezler ve bilimsel yayınlar.</p><p data-en hidden>Theses and scholarly publications.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card" href="./cv/"><span class="directory-number">04 / CV</span><h3 data-tr>Akademik yolculuk</h3><h3 data-en hidden>Academic journey</h3><p data-tr>Eğitim, yöntemler ve deneyimler.</p><p data-en hidden>Education, methods and experience.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card" href="./blog/"><span class="directory-number">05 / BLOG</span><h3 data-tr>Bilimsel notlar</h3><h3 data-en hidden>Science notes</h3><p data-tr>Deneyimler, gözlemler, okumalar ve merak ettiğim konular.</p><p data-en hidden>Experiences, observations, readings and topics I am curious about.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card" href="./contact/"><span class="directory-number">06 / CONTACT</span><h3 data-tr>İletişim</h3><h3 data-en hidden>Contact</h3><p data-tr>Akademik iş birlikleri ve iletişim.</p><p data-en hidden>Academic collaboration and contact.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+    <a class="directory-card directory-wide" href="./gallery/"><span class="directory-number">PHOTO ALBUM / ALBÜM</span><h3 data-tr>Fotoğraf albümü</h3><h3 data-en hidden>Photo album</h3><p data-tr>Bilim, kampüs ve günlük hayattan farklı kareler.</p><p data-en hidden>Moments from science, campus and everyday life.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
   </main>
   <footer class="shell footer"><span>© <span id="year">2026</span> Yazgan Uğur</span><span data-tr>İstanbul, Türkiye</span><span data-en hidden>Istanbul, Türkiye</span><a href="#top" data-tr>Yukarı ↑</a><a href="#top" data-en hidden>Back to top ↑</a></footer>
 </body>
