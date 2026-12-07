@@ -70,7 +70,7 @@
     menuButton.setAttribute('aria-expanded', String(open));
   });
   for (const link of navigation?.querySelectorAll('a') || []) link.addEventListener('click', closeMenu);
-  window.addEventListener('resize', () => { if (window.innerWidth > 760) closeMenu(); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 900) closeMenu(); });
   document.getElementById('print-cv')?.addEventListener('click', () => window.print());
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
