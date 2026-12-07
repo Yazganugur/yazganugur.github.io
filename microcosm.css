@@ -28,6 +28,7 @@ body { isolation: isolate; }
 .micro-swatch.infected { background: #dba78a; border-color: #b36655; border-radius: 5px; width: 13px; }
 .micro-swatch.cellulose { background: #87c4c5; border-color: #478b91; border-radius: 5px; width: 13px; }
 .micro-swatch.enzyme { background: #e2c384; border-color: #b09752; }
+.micro-swatch.sugar { background: #c0cba6; border-color: #7b9b86; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); }
 .micro-control-actions { display: flex; flex-wrap: wrap; gap: 5px; margin: 13px 0 10px; }
 .micro-control-actions button { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; font-weight: 600; padding: 6px 8px; min-height: 30px; }
 .micro-control-actions button:hover { border-color: var(--line-strong); background: var(--surface-soft); }
