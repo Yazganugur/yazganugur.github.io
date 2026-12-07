@@ -1,0 +1,48 @@
+/* Full-viewport living background. The actual organisms occupy the page gutters. */
+body { isolation: isolate; }
+.micro-ambient { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.micro-dragging { cursor: grabbing !important; user-select: none; }
+.micro-pickable { cursor: grab; }
+.micro-dock { position: fixed; right: 20px; bottom: 19px; z-index: 25; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; max-width: calc(100% - 32px); color: var(--ink); }
+.micro-dock-bar { display: flex; align-items: stretch; background: var(--white); border: 1px solid var(--line-strong); border-radius: 40px; box-shadow: 0 5px 24px #10272d16; overflow: hidden; }
+.micro-dock-bar button { border: 0; color: var(--ink); background: transparent; white-space: nowrap; }
+.micro-dock-bar button:hover { background: var(--surface-soft); }
+.micro-dock-bar button:focus-visible { outline-offset: -3px; }
+.micro-dock-open { display: flex; align-items: center; gap: 8px; padding: 9px 13px; font-size: 12px; font-weight: 600; }
+.micro-dock-open svg { width: 24px; height: 24px; color: var(--accent); }
+.micro-dock-arrow { color: var(--accent); font-size: 15px; }
+.micro-dock-open[aria-expanded="true"] .micro-dock-arrow { transform: rotate(180deg); }
+.micro-dock-pause { padding: 0 13px; border-left: 1px solid var(--line) !important; font-size: 14px; min-width: 42px; }
+.micro-controls { width: min(356px, calc(100vw - 32px)); padding: 16px; border: 1px solid var(--line-strong); background: var(--white); color: var(--ink); border-radius: 9px; box-shadow: 0 16px 50px #10272d24; }
+.micro-controls-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.micro-kicker { color: var(--accent); font: 500 9.5px/1.4 var(--mono); letter-spacing: .10em; margin-bottom: 4px; }
+.micro-controls-head strong { font: 400 25px/1.2 var(--serif); letter-spacing: -.02em; }
+.micro-icon-btn { display: grid; place-items: center; width: 28px; height: 28px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); background: transparent; }
+.micro-icon-btn:hover { background: var(--surface-soft); }
+.micro-instructions { margin: 10px 0 12px; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.micro-legend { display: flex; flex-wrap: wrap; gap: 8px 12px; color: var(--muted); font-size: 10px; }
+.micro-legend > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.micro-swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1px solid #869a94; flex: none; }
+.micro-swatch.phage { background: #9cb8d3; border-color: #5d84a4; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); }
+.micro-swatch.host { background: #81bda2; border-color: #478d72; border-radius: 5px; width: 13px; }
+.micro-swatch.infected { background: #dba78a; border-color: #b36655; border-radius: 5px; width: 13px; }
+.micro-swatch.cellulose { background: #87c4c5; border-color: #478b91; border-radius: 5px; width: 13px; }
+.micro-swatch.enzyme { background: #e2c384; border-color: #b09752; }
+.micro-control-actions { display: flex; flex-wrap: wrap; gap: 5px; margin: 13px 0 10px; }
+.micro-control-actions button { display: inline-flex; align-items: center; gap: 5px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 4px; font-size: 11px; font-weight: 600; padding: 6px 8px; min-height: 30px; }
+.micro-control-actions button:hover { border-color: var(--line-strong); background: var(--surface-soft); }
+.micro-record { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 5px; margin: 10px 0; }
+.micro-record > div { display: flex; flex-direction: column; background: var(--surface-soft); border-radius: 4px; padding: 7px 8px; gap: 2px; }
+.micro-record strong { font: 500 19px/1.2 var(--mono); color: var(--accent); }
+.micro-record span { font-size: 10px; line-height: 1.3; color: var(--muted); }
+.micro-status { font-size: 11.5px; color: var(--ink); line-height: 1.55; border-top: 1px solid var(--line); padding-top: 9px; min-height: 41px; }
+.micro-disclaimer { font-size: 10px; color: var(--muted); line-height: 1.45; margin-top: 8px; }
+/* The featured article now fills its section without a second animation card. */
+.home-feature-grid { grid-template-columns: minmax(0,1fr); }
+.home-feature .featured-post { display: grid; grid-template-columns: .92fr 1.08fr; min-height: 288px; }
+.home-feature .featured-image { height: 100%; min-height: 288px; border-right: 1px solid var(--line); border-bottom: 0; }
+.home-feature .featured-copy { padding: 30px 34px; }
+.home-feature .featured-copy h3 { font-size: clamp(26px,3vw,36px); }
+.home-feature .featured-image img { max-height: 253px; }
+@media(max-width: 760px) { .home-feature .featured-post { display: flex; flex-direction: column; min-height: 0; } .home-feature .featured-image { min-height: 230px; height: 230px; border-right: 0; border-bottom: 1px solid var(--line); } .home-feature .featured-image img { max-height: 205px; } .home-feature .featured-copy { padding: 22px 20px; } .micro-dock { right: 10px; bottom: 11px; } .micro-dock-open { padding: 7px 9px; gap: 5px; font-size: 11px; } .micro-dock-open svg { width: 21px; height: 21px; } .micro-dock-pause { min-width: 35px; padding-inline: 10px; } .micro-controls { max-height: calc(100vh - 85px); overflow-y: auto; } .footer { padding-bottom: 68px; } }
+@media print { .micro-ambient,.micro-dock { display:none !important; } }

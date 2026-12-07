@@ -20,10 +20,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="../styles.css?v=a5892d44d7b9">
+  <link rel="stylesheet" href="../microcosm.css?v=554da928146b">
   <script>try{const t=localStorage.getItem('yu-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.dataset.theme='dark';}catch(_){}</script>
   <script defer src="../app.js?v=756d8728bcb9"></script>
+  <script defer src="../microcosm.js?v=e608429d2a52"></script>
 </head>
 <body class="contact-page" data-page="contact" data-title-tr="İletişim — Yazgan Uğur" data-title-en="Contact — Yazgan Uğur">
+  <canvas class="micro-ambient" id="micro-ambient" aria-hidden="true"></canvas>
   <a class="skip-link" href="#main">İçeriğe geç / Skip to content</a>
   <header class="site-header" id="top">
     <div class="shell header-inner">
@@ -131,6 +134,17 @@
       <a href="#top" class="footer-top" data-tr>Yukarı ↑</a><a href="#top" class="footer-top" data-en hidden>Back to top ↑</a>
     </div>
   </footer>
+  <div class="micro-dock" aria-label="Mikrodünya animasyon kontrolleri / Microcosm controls">
+    <div id="micro-controls" class="micro-controls" hidden>
+      <div class="micro-controls-head"><div><p class="micro-kicker">YU / LIVING BACKGROUND</p><strong data-tr>Mikrodünya</strong><strong data-en hidden>Microcosm</strong></div><button type="button" id="micro-close-controls" class="micro-icon-btn" aria-label="Kapat / Close">✕</button></div>
+      <p class="micro-instructions" data-tr>Sol kenardaki fajı yeşil konağa sürükle. Sağda selülazlar lifleri parçalar; altın renkli şekerler hücreye girer.</p><p class="micro-instructions" data-en hidden>Drag a phage onto a green host on the left. On the right, cellulases break down fibres and golden sugars enter the cells.</p>
+      <div class="micro-legend"><span><b class="micro-swatch phage"></b><span data-tr>Faj</span><span data-en hidden>Phage</span></span><span><b class="micro-swatch host"></b><span data-tr>Konak</span><span data-en hidden>Host</span></span><span><b class="micro-swatch infected"></b><span data-tr>Enfekte</span><span data-en hidden>Infected</span></span><span><b class="micro-swatch cellulose"></b><span data-tr>Selülaz üreten</span><span data-en hidden>Cellulolytic</span></span><span><b class="micro-swatch enzyme"></b><span data-tr>Enzim / şeker</span><span data-en hidden>Enzyme / sugar</span></span></div>
+      <div class="micro-control-actions"><button type="button" id="micro-infect"><span aria-hidden="true">⊕</span><span data-tr>Fajı bağla</span><span data-en hidden>Attach phage</span></button><button type="button" id="micro-secrete"><span aria-hidden="true">✧</span><span data-tr>Selülaz salgılat</span><span data-en hidden>Secrete cellulase</span></button><button type="button" id="micro-add"><span aria-hidden="true">+</span><span data-tr>Faj ekle</span><span data-en hidden>Add phage</span></button><button type="button" id="micro-speed" aria-label="Hızı değiştir / Change speed">1×</button><button type="button" id="micro-reset"><span aria-hidden="true">↻</span><span data-tr>Sıfırla</span><span data-en hidden>Reset</span></button></div>
+      <div class="micro-record"><div><strong id="micro-stat-infected">0</strong><span data-tr>Enfeksiyon</span><span data-en hidden>Infections</span></div><div><strong id="micro-stat-lysis">0</strong><span data-tr>Lizis</span><span data-en hidden>Lysis</span></div><div><strong id="micro-stat-sugar">0</strong><span data-tr>Şeker alımı</span><span data-en hidden>Sugar uptake</span></div></div>
+      <p id="micro-lab-status" class="micro-status" role="status" aria-live="polite"></p><p class="micro-disclaimer" data-tr>Temsili görselleştirme; gerçek deney verisi veya biyolojik ölçek değildir.</p><p class="micro-disclaimer" data-en hidden>Schematic visualization, not experimental data or biological scale.</p>
+    </div>
+    <div class="micro-dock-bar"><button type="button" class="micro-dock-open" data-micro-open aria-expanded="false" aria-controls="micro-controls"><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35"><path d="m14 3 6 3.5v7L14 17l-6-3.5v-7zM14 3v14M8 6.5l12 7m0-7-12 7M14 17v4m-5-1h10m-5 1-6 5m6-5 6 5"/><circle cx="23" cy="8" r="2"/></svg><span data-tr>Mikrodünya</span><span data-en hidden>Microcosm</span><span class="micro-dock-arrow" aria-hidden="true">⌃</span></button><button type="button" class="micro-dock-pause" data-micro-pause aria-pressed="false" aria-label="Animasyonları duraklat / Pause animations"><span data-micro-pause-icon aria-hidden="true">Ⅱ</span></button></div>
+  </div>
   <dialog class="lightbox" id="lightbox" aria-label="Fotoğraf önizleme / Photo preview">
     <div class="lightbox-frame">
       <div class="lightbox-bar">
