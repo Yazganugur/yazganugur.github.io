@@ -695,6 +695,31 @@ p, h1, h2, h3 { margin: 0; }
 .lightbox-figure img { max-width: 100%; max-height: 70vh; width: auto; height: auto; object-fit: contain; border-radius: 4px; background: #0a161a; }
 .lightbox-figure figcaption { font-size: 14px; color: #cde0d7; text-align: center; line-height: 1.5; max-width: 680px; }
 
+/* Project cards, project pages and homepage album preview */
+.ongoing-project { display: flex; flex-direction: column; }
+.ongoing-meta { flex-wrap: nowrap; align-items: flex-start; }
+.ongoing-meta .project-kicker { min-width: 0; letter-spacing: 0; padding-top: 5px; }
+@media (min-width: 761px) and (max-width: 1290px) { .ongoing-meta { min-height: 39px; } }
+.project-card-link::after { content: ''; position: absolute; inset: 0; }
+.project-card-link:focus-visible { outline: 0; }
+.ongoing-project:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+.project-more { margin-top: auto; padding-top: 18px; font-size: 13px; font-weight: 600; color: var(--accent); }
+.album-strip .gallery-photo img { aspect-ratio: 4/3; object-fit: cover; }
+.project-detail .thesis-detail-body h2 { margin-top: 30px; }
+.project-detail .thesis-detail-body > p { margin-bottom: 14px; }
+.project-question { background: var(--surface-soft); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 22px 26px; }
+.project-detail .project-question h2 { font: 600 13px/1.5 var(--sans); color: var(--accent); margin: 0 0 6px; }
+.project-question p { font: 400 25px/1.4 var(--serif); }
+.project-schema { margin: 28px 0 0; }
+.project-schema ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 34px; }
+.project-schema li { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 18px; font-size: 13.5px; line-height: 1.55; color: var(--muted); }
+.project-schema li + li::before { content: '→'; position: absolute; left: -35px; width: 34px; top: 50%; transform: translateY(-50%); text-align: center; font-size: 18px; color: var(--accent); }
+.project-schema strong { color: var(--ink); font-size: 15px; margin-bottom: 3px; }
+.schema-icon svg { display: block; width: 88px; height: 68px; color: var(--accent); margin-bottom: 12px; }
+.project-schema figcaption { font-size: 12px; color: var(--muted); margin-top: 12px; }
+/* Leave room for the floating Microcosm control below the footer links. */
+.footer { padding-bottom: 88px; }
+
 /* Responsive */
 @media (max-width: 1040px) {
   .shell { width: min(calc(100% - 64px), var(--max)); }
@@ -751,6 +776,10 @@ p, h1, h2, h3 { margin: 0; }
   .ongoing-project h3 { font-size: 26px; }
   .project { grid-template-columns: 1fr 38px; gap: 7px 12px; padding-block: 19px; }
   .project-kicker { grid-column: 1 / -1; }
+  .project-schema ol { grid-template-columns: 1fr; }
+  .project-schema li + li::before { content: '↓'; left: 0; width: 100%; top: -18px; }
+  .project-question { padding: 18px 20px; }
+  .project-question p { font-size: 21px; }
   .project-link, .project-mark { width: 38px; height: 38px; }
   .timeline-entry { grid-template-columns: 1fr; gap: 8px; padding-block: 18px; }
   .visual-timeline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }

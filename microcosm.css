@@ -46,4 +46,9 @@ body { isolation: isolate; }
 .home-feature .featured-copy h3 { font-size: clamp(26px,3vw,36px); }
 .home-feature .featured-image img { max-height: 253px; }
 @media(max-width: 760px) { .home-feature .featured-post { display: flex; flex-direction: column; min-height: 0; } .home-feature .featured-image { min-height: 230px; height: 230px; border-right: 0; border-bottom: 1px solid var(--line); } .home-feature .featured-image img { max-height: 205px; } .home-feature .featured-copy { padding: 22px 20px; } .micro-dock { right: 10px; bottom: 11px; } .micro-dock-open { padding: 7px 9px; gap: 5px; font-size: 11px; } .micro-dock-open svg { width: 21px; height: 21px; } .micro-dock-pause { min-width: 35px; padding-inline: 10px; } .micro-controls { max-height: calc(100vh - 85px); overflow-y: auto; } .footer { padding-bottom: 68px; } }
+/* Keep organisms in the page gutters, never behind text. --gutter follows .shell. */
+.micro-ambient { --gutter: max(48px, calc((100% - 1190px) / 2)); -webkit-mask-image: linear-gradient(to right, #000 calc(var(--gutter) - 14px), transparent var(--gutter), transparent calc(100% - var(--gutter)), #000 calc(100% - var(--gutter) + 14px)); mask-image: linear-gradient(to right, #000 calc(var(--gutter) - 14px), transparent var(--gutter), transparent calc(100% - var(--gutter)), #000 calc(100% - var(--gutter) + 14px)); }
+@media(max-width: 1040px) { .micro-ambient { --gutter: 32px; } }
+@media(max-width: 760px) { .micro-ambient { --gutter: 20px; } }
+@media(max-width: 370px) { .micro-ambient { --gutter: 14px; } }
 @media print { .micro-ambient,.micro-dock { display:none !important; } }
