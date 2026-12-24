@@ -706,7 +706,7 @@ p, h1, h2, h3 { margin: 0; }
 .project-more { margin-top: auto; padding-top: 18px; font-size: 13px; font-weight: 600; color: var(--accent); }
 .album-strip .gallery-photo img { aspect-ratio: 4/3; object-fit: cover; }
 .project-detail .thesis-detail-body h2 { margin-top: 30px; }
-.project-detail .thesis-detail-body > p { margin-bottom: 14px; }
+.project-detail .thesis-detail-body > p { margin-bottom: 14px; max-width: none; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .project-question { background: var(--surface-soft); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; padding: 22px 26px; }
 .project-detail .project-question h2 { font: 600 13px/1.5 var(--sans); color: var(--accent); margin: 0 0 6px; }
 .project-question p { font: 400 25px/1.4 var(--serif); }
